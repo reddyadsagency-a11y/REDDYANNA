@@ -1,0 +1,11 @@
+PACK: StudyBot Premium Emojis
+TITLE: Custom emoji mapping
+COUNT: 0
+
+# Format for each entry:
+# <emoji>  <custom_emoji_id>
+#
+# Example format only (replace with a real custom emoji ID):
+# 💎  1234567890123456789
+#
+# Do not use the example ID above. Add real IDs from your own Telegram custom emoji pack.
