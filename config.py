@@ -21,7 +21,7 @@ def _read_int(name: str, default: int) -> int:
 
 
 # Required credentials
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9001361284:AAF7uD3EIC83027ClxZmSKplsVTFMPkG3Cs").strip()
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN environment variable is not set")
 
@@ -32,7 +32,7 @@ if ADMIN_ID <= 0:
     raise RuntimeError("Set ADMIN_ID to your Telegram numeric user ID")
 
 ADMIN_IDS = {ADMIN_ID}
-_extra_admins = os.getenv("ADMIN_IDS", "")
+_extra_admins = os.getenv("ADMIN_IDS", "9133580575")
 for _item in _extra_admins.split(","):
     _item = _item.strip()
     if _item:
